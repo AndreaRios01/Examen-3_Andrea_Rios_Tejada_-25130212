@@ -17,8 +17,12 @@
 		<SupportedOSPlatformVersion>24.0</SupportedOSPlatformVersion>
 	</PropertyGroup>
 
+	<PropertyGroup Condition="'$(Configuration)' == 'Debug'">
+		<DefineConstants>$(DefineConstants);MAUI_DEVFLOW</DefineConstants>
+		<MauiDevFlowIncludeProjectPath>true</MauiDevFlowIncludeProjectPath>
+	</PropertyGroup>
+
 	<ItemGroup>
-		<!-- Icono y splash: reemplaza los SVG por los tuyos -->
 		<MauiIcon Include="Resources\AppIcon\appicon.svg" ForegroundFile="Resources\AppIcon\appiconfg.svg" Color="#1D4ED8" />
 		<MauiSplashScreen Include="Resources\Splash\splash.svg" Color="#1D4ED8" BaseSize="128,128" />
 		<MauiImage Include="Resources\Images\*" />
@@ -29,6 +33,10 @@
 	<ItemGroup>
 		<PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.0" />
+	</ItemGroup>
+
+	<ItemGroup Condition="'$(Configuration)' == 'Debug'">
+		<PackageReference Include="Microsoft.Maui.DevFlow.Agent" Version="0.1.0-preview.14.26531.2" />
 	</ItemGroup>
 
 </Project>
