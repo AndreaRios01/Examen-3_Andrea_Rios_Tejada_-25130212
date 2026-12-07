@@ -28,7 +28,7 @@
                        PlaceholderColor="#526A82"
                        Background="White" />
 
-              <Button Text="Mandar Saludo :D" Clicked="OnOrdenarClicked"/>
+              <Button Text="Mandar Saludo :D" Clicked="OnMandarClicked"/>
 
               <Button Text="Borrar Saludo :C" Clicked="OnBorrarClicked" />
 

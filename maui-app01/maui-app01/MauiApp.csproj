@@ -9,7 +9,7 @@
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
 
-		<ApplicationTitle>Restaurante Mota Nueva</ApplicationTitle>
+		<ApplicationTitle>Examen 3</ApplicationTitle>
 		<ApplicationId>com.companyname.mauiapp.nueva</ApplicationId>
 		<ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
 		<ApplicationVersion>1</ApplicationVersion>

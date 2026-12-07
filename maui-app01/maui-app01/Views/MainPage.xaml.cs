@@ -8,9 +8,17 @@ public partial class MainPage : ContentPage
     }
 
 
-    void OnOrdenarClicked(object sender, EventArgs e)
+    void OnMandarClicked(object sender, EventArgs e)
     {
-        lblResumen.Text = $"Nombre: {txtNombre.Text}";
+        if (string.IsNullOrWhiteSpace(txtNombre.Text))
+        {
+            lblResumen.Text = "Por favor, ingrese un nombre.";
+        }
+        else
+        {
+            lblResumen.Text = "Hola soy " + txtNombre.Text;
+        }
+
     }
 
     void OnBorrarClicked(object sender, EventArgs e)
